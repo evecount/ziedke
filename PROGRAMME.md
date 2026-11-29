@@ -30,7 +30,7 @@ must pass, then the right to sell.
 
 - Validity 24 months; renewal by continuing-education exam.
 - Sittings are scored free of charge, for any candidate (founder decision, 30 Nov 2026).
-- Outcome policy: a candidate who fails receives 40 percent off the full two-day workshop. A candidate who passes is certified; a candidate who finishes in the top quartile, inside a completion time that rules out looking up every question with an AI, is offered a job on the advisor track. (Founder decision, 30 Nov 2026.)
+- Outcome policy: a candidate who completes a sitting receives 40 percent off the full two-day workshop, pass or fail. A candidate who passes is certified; a candidate who finishes in the top quartile, inside a completion time that rules out looking up every question with an AI, is offered a job on the advisor track. (Founder decision, 30 Nov 2026.)
 - Modelled deliberately on AWS Certified Cloud Practitioner →
   Solutions Architect and the GCP certification ladder: a
   foundational credential anyone motivated can earn, professional
