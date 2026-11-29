@@ -29,6 +29,7 @@ must pass, then the right to sell.
 | 3 | ZIEDKE Senior Advisor (ZSA) | Delivered-engagement portfolio | Panel review (requires ZCA + 2 delivered pilots) | All packages incl. Production Rollout |
 
 - Validity 24 months; renewal by continuing-education exam.
+- Sittings are scored free of charge, for any candidate (founder decision, 30 Nov 2026).
 - Modelled deliberately on AWS Certified Cloud Practitioner →
   Solutions Architect and the GCP certification ladder: a
   foundational credential anyone motivated can earn, professional
