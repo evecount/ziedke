@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ZIEDKE Papers — documentation and sources</title>
+<meta name="description" content="The ZIEDKE document library: our own papers and the annotated source literature the work stands on, including the search record behind the unclaimed-territory claim.">
+<link rel="stylesheet" href="../style.css">
+<style>.docid{font-family:ui-monospace,Menlo,monospace;font-size:.78rem;color:#b45309;letter-spacing:.04em} td p{margin:.15rem 0}</style>
+</head><body>
+<div class="topstrip"><span>ZIEDKE <span class="dot">●</span> v0.1 — RESEARCH PROTOTYPE</span><span>SHIPPING IN PUBLIC</span><span>EST. 30 NOV 2026, 2:13 AM SGT</span></div>
+<header class="site-nav"><div class="brand"><a href="../index.html" style="color:inherit">ZIEDKE</a></div><nav>
+  <a href="../packages.html">Packages</a>
+  <a href="../clients.html">Who it protects</a>
+  <a href="../workshops.html">Workshops</a>
+  <a href="index.html">Papers</a>
+  <a href="../advisors.html">Become an advisor</a>
+  <a href="../book.html">Book a consultation</a>
+</nav></header>
+<main>
+  <p class="kicker">Documentation · Papers &amp; sources</p>
+  <h1>The paper stack.</h1>
+  <p class="lede">Everything ZIEDKE claims, it claims on paper. This directory holds our own documents first, then the source literature they stand on — each entry annotated with what it establishes and what it does not. It is also the record behind the unclaimed-territory position: the search that found this source unworked is documented here, dated, and re-run each certification cycle.</p>
+
+  <h2>ZIEDKE documents</h2>
+  <table>
+    <tr><th style="width:16%">Document</th><th>Title &amp; contents</th><th style="width:14%">Version</th></tr>
+    <tr><td><span class="docid">ZDK-P-001</span></td><td><p><b><a href="https://github.com/evecount/ziedke/blob/main/docs/PREMISE.md">Core Premise &amp; Research Angles</a></b></p><p>The founding document: agentic artifact entropy defined, the measurement method, and what would prove the hypothesis or kill it.</p></td><td>Nov 2026</td></tr>
+    <tr><td><span class="docid">ZDK-P-002</span></td><td><p><b><a href="https://github.com/evecount/ziedke/blob/main/docs/RESEARCH.md">Research Synthesis — the literature, angle by angle</a></b></p><p>Four-angle review (min-entropy, extractors, SP 800-90B estimation, behavioural sources) including the documented gap: no source found working agentic execution artifacts as entropy.</p></td><td>Nov 2026</td></tr>
+    <tr><td><span class="docid">ZDK-P-003</span></td><td><p><b><a href="https://github.com/evecount/ziedke/blob/main/docs/ONEPAGER.md">Executive One-Pager</a></b></p><p>The client-facing summary: problem, method, the 90-day proof of value, and the unclaimed-territory position in certified wording.</p></td><td>Nov 2026</td></tr>
+    <tr><td><span class="docid">ZDK-P-004</span></td><td><p><b><a href="https://github.com/evecount/ziedke/blob/main/PROGRAMME.md">The Advisor Programme</a></b></p><p>Business model documentation: certification ladder (ZCP → ZCA → ZSA), packages, client classes, Care retainers, claims discipline, and the no-one-gets-fired rule.</p></td><td>Nov 2026</td></tr>
+    <tr><td><span class="docid">ZDK-P-005</span></td><td><p><b><a href="https://github.com/evecount/ziedke">Prototype &amp; benchmark record</a></b></p><p>The working code and its measured results: harvester, entropy estimation, SP 800-90B health tests, extractor, ratchet. Measurements are reproducible from the repository.</p></td><td>v0.1</td></tr>
+    <tr><td><span class="docid">ZDK-P-006</span></td><td><p><b><a href="https://github.com/evecount/ziedke/blob/main/BUSINESS_PLAN.md">Business Plan — Angel Round</a></b></p><p>The investor document: market built bottom-up from the packages, the engineer-carried go-to-market, competition and moat, the 12-month roadmap, the ask, and the pitch as delivered — including the hard questions answered straight.</p></td><td>Nov 2026</td></tr>
+  </table>
+
+  <h2>Sources — the ground we stand on</h2>
+  <p>Annotated in the order the method uses them. Foundational standards first, then the 2024–2026 literature our research synthesis works through.</p>
+  <table>
+    <tr><th style="width:16%">Reference</th><th>Citation &amp; annotation</th><th style="width:14%">Year</th></tr>
+    <tr><td><span class="docid">NIST SP 800-90B</span></td><td><p><b>Recommendation for the Entropy Sources Used for Random Bit Generation</b> (Turan et al., NIST).</p><p>The estimation and health-test discipline every ZIEDKE audit follows: min-entropy, MCV estimation, Repetition Count and Adaptive Proportion tests. Our method claims conformance of method, not certification.</p></td><td>2018</td></tr>
+    <tr><td><span class="docid">RFC 5869</span></td><td><p><b>HKDF: HMAC-based Extract-and-Expand Key Derivation Function</b> (Krawczyk &amp; Eronen, IETF).</p><p>The extractor and ratchet construction in the prototype; verified against the RFC's published test vectors.</p></td><td>2010</td></tr>
+    <tr><td><span class="docid">FIPS 203</span></td><td><p><b>Module-Lattice-Based Key-Encapsulation Mechanism (ML-KEM)</b> (NIST).</p><p>The post-quantum standard ZIEDKE seeds. ZIEDKE supplies entropy to key formation; it does not modify the algorithm.</p></td><td>2024</td></tr>
+    <tr><td><span class="docid">Jitterentropy</span></td><td><p><b>CPU Jitter Random Number Generator</b> (Stephan Mueller).</p><p>The validated prior art for timing-jitter entropy: SP 800-90B-assessed at 1 bit per time delta, in the Linux kernel. ZIEDKE's claim begins where this ends — the agentic artifact classes above raw timing.</p></td><td>ongoing</td></tr>
+    <tr><td><span class="docid">10.1016/j.jisa.2025.104272</span></td><td><p><b><a href="https://doi.org/10.1016/j.jisa.2025.104272">Shepherd &amp; Hurley</a></b>, Journal of Information Security and Applications 95.</p><p>Our standing warning: combining many correlated sources collapses Shannon estimates toward far lower min-entropy. Why ZIEDKE budgets by conservative min-entropy and treats source combination as a measured question, not an assumption.</p></td><td>2025</td></tr>
+    <tr><td><span class="docid">10.1016/j.mejo.2024.106363</span></td><td><p><b><a href="https://doi.org/10.1016/j.mejo.2024.106363">Ni et al.</a></b>, Microelectronics Journal 151.</p><p>A full non-IID SP 800-90B estimator spread on a real source — the reference format for how ZIEDKE reports estimator disagreement instead of a single flattering number.</p></td><td>2024</td></tr>
+    <tr><td><span class="docid">10.1016/j.jisa.2020.102695</span></td><td><p><b><a href="https://doi.org/10.1016/j.jisa.2020.102695">Lai et al.</a></b>, Journal of Information Security and Applications 58.</p><p>Lossless fuzzy extraction for low-entropy noisy sources — the closest published analogue to conditioning messy behavioural material, and a candidate component for the agent-state artifact class.</p></td><td>2021</td></tr>
+    <tr><td><span class="docid">TCS 945:113681</span></td><td><p><b>Zhou, Liu &amp; Cui</b>, Theoretical Computer Science 945.</p><p>Computational fuzzy extractors from LWE — the bridge between noisy local artifacts and post-quantum assumptions, on our research roadmap.</p></td><td>2023</td></tr>
+    <tr><td><span class="docid">TCS 994 / 999</span></td><td><p><b>Jia et al.</b> (TCS 994:114481) · <b>Lin et al.</b> (TCS 999:114553).</p><p>(Module-)LWE hardness results under seed min-entropy conditions — the formal ground for how much entropy a seed must carry, which our audits measure against.</p></td><td>2024</td></tr>
+    <tr><td><span class="docid">Procedia CS 272</span></td><td><p><b>Kaiym et al.</b>, Procedia Computer Science 272:475–482.</p><p>Entropy-monitored adaptive key generation — a candidate upgrade path for the ZIEDKE ratchet, noted in the research synthesis.</p></td><td>2025</td></tr>
+    <tr><td><span class="docid">Array 31:101166</span></td><td><p><b>Švarcmajer et al.</b>, Array 31.</p><p>Local entropy is regime-dependent (effect size d = 3.0 across workloads) — why ZIEDKE estimates per workload and never assumes stationarity.</p></td><td>2026</td></tr>
+    <tr><td><span class="docid">Integration 109</span></td><td><p><b>He et al.</b>, Integration 109:102720.</p><p>Closed-form bias-to-min-entropy relations with online health testing — informs the prototype's continuous monitoring design.</p></td><td>2026</td></tr>
+    <tr><td><span class="docid">Optics Comms 616</span></td><td><p><b>Melalkia et al.</b>, Optics Communications 616:133299.</p><p>Conditional min-entropy under side information — the formal version of our adversary question: what remains unpredictable to someone watching the machine?</p></td><td>2026</td></tr>
+  </table>
+
+  <h2>The search record</h2>
+  <p>Four structured searches of the peer-reviewed literature via ScienceDirect (Singapore Institute of Technology institutional access), November 2026: (1) execution/OS-event entropy for key generation — two results, both quantum hardware RNG, none on execution artifacts; (2) min-entropy estimation and combination of sources; (3) randomness and fuzzy extractors for noisy sources; (4) behavioural/biometric key generation. Angles 2–4 returned a rich literature on everything except the agentic execution source itself. That documented absence is the basis of the unclaimed-territory position, stated in certified wording as: <i>"In our November 2026 search of the peer-reviewed literature, we found no one else working this source."</i> The search is re-run each certification cycle; if the territory is claimed, this page changes first.</p>
+  <div class="cta-row"><a class="cta" href="../workshops.html">Learn it hands-on: the workshop</a><a class="cta alt" href="../book.html">Book a consultation</a></div>
+<footer><p>ZIEDKE is an original project by <b>Gwendalynn Lim</b> and a property of <b>Eve Count</b> · <a href="mailto:gwen@evecount.com">gwen@evecount.com</a> · ziedke.com<br><span class="fineprint">Bibliographic entries link to publisher pages and DOIs. Annotations are ZIEDKE working notes: what each source establishes, and what it does not. The gap this library documents is stated as a search result, dated, and re-run each certification cycle.</span></p></footer>
+</main></body></html>

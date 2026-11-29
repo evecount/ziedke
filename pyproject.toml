@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ziedke"
+version = "0.1.0"
+description = "ZIEDKE - Zero-Infrastructure Entropy & Dynamic Key Engine: a research prototype harvesting local agentic execution artifacts as entropy for key formation."
+readme = "README.md"
+license = { text = "Proprietary - (c) Gwendalynn Lim. Research prototype, not for production use." }
+requires-python = ">=3.10"
+authors = [{ name = "Gwendalynn Lim" }]
+
+[project.scripts]
+ziedke = "ziedke.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Book a consultation — ZIEDKE</title>
+<meta name="description" content="Book a consultation with a certified ZIEDKE advisor: discovery call, audit scoping, or advisor programme enquiry.">
+<link rel="stylesheet" href="style.css"></head><body>
+<div class="topstrip"><span>ZIEDKE <span class="dot">●</span> v0.1 — RESEARCH PROTOTYPE</span><span>SHIPPING IN PUBLIC</span><span>EST. 30 NOV 2026, 2:13 AM SGT</span></div>
+<nav>
+  <span class="brand">ZIEDKE</span>
+  <a href="index.html">Home</a>
+  <a href="packages.html">Packages</a>
+  <a href="clients.html">Who it protects</a>
+  <a href="workshops.html">Workshops</a>
+  <a href="papers/index.html">Papers</a>
+  <a href="book.html">Book a consultation</a>
+  <a href="advisors.html">Become an advisor</a>
+  <a href="https://github.com/evecount/ziedke">Research</a>
+</nav>
+<main>
+  <p class="kicker">Client area · Book a consultation</p>
+  <h1>Talk to a certified advisor.</h1>
+  <p class="lede">Thirty minutes, no obligation, no sales script beyond your questions. Tell us a little about your estate and we will match you with an advisor certified for the package you are considering.</p>
+  <form id="bookform">
+    <label for="name">Your name</label>
+    <input id="name" required autocomplete="name">
+    <label for="email">Work email</label>
+    <input id="email" type="email" required autocomplete="email">
+    <label for="org">Organisation</label>
+    <input id="org" autocomplete="organization">
+    <label for="package">I am interested in</label>
+    <select id="package">
+      <option value="Not sure yet — advise me">Not sure yet — advise me</option>
+      <option value="Package 1 — Shadow Entropy Audit">Package 1 — Shadow Entropy Audit</option>
+      <option value="Package 2 — Sidecar Pilot">Package 2 — Sidecar Pilot</option>
+      <option value="Package 3 — Production Rollout">Package 3 — Production Rollout</option>
+      <option value="Becoming a ZIEDKE advisor">Becoming a ZIEDKE advisor</option>
+    </select>
+    <label for="notes">Anything we should know? (estate size, cloud/on-prem mix, PQC deadlines)</label>
+    <textarea id="notes" rows="4"></textarea>
+    <div class="cta-row"><button class="cta" type="submit">Request my consultation</button></div>
+    <p class="fineprint">Submitting opens your email client with the consultation request addressed to gwen@evecount.com — nothing is sent until you press send there. Prefer to write directly? Email <a href="mailto:gwen@evecount.com">gwen@evecount.com</a> with the subject "ZIEDKE consultation".</p>
+  </form>
+  <script>
+    const params = new URLSearchParams(location.search);
+    const map = { audit: 1, pilot: 2, rollout: 3 };
+    if (map[params.get('package')] !== undefined) document.getElementById('package').selectedIndex = map[params.get('package')];
+    document.getElementById('bookform').addEventListener('submit', function (e) {
+      e.preventDefault();
+      const v = id => document.getElementById(id).value.trim();
+      const body = ['Name: ' + v('name'), 'Email: ' + v('email'), 'Organisation: ' + v('org'), 'Interested in: ' + v('package'), '', v('notes')].join('\n');
+      location.href = 'mailto:gwen@evecount.com?subject=' + encodeURIComponent('ZIEDKE consultation — ' + v('package')) + '&body=' + encodeURIComponent(body);
+    });
+  </script>
+<footer><p>ZIEDKE is an original project by <b>Gwendalynn Lim</b> and a property of <b>Eve Count</b> · <a href="mailto:gwen@evecount.com">gwen@evecount.com</a> · ziedke.com<br><span class="fineprint">ZIEDKE is in research-prototype and pilot stage. Entropy claims are presented as measurements from your own audit, not certifications. Advisors may only sell packages they are certified for, and may only make claims in the certified materials. That honesty is part of the product.</span></p></footer>
+</main></body></html>

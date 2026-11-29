@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ZIEDKE workshops — hands-on post-quantum experience for engineering teams</title>
+<meta name="description" content="A hands-on workshop where your engineers measure real entropy, run SP 800-90B health tests, and seed ML-KEM keys from their own machines' execution artifacts. The quantum-era experience every engineer wants on their record — booked by their boss.">
+<link rel="stylesheet" href="style.css"></head><body>
+<div class="topstrip"><span>ZIEDKE <span class="dot">●</span> v0.1 — RESEARCH PROTOTYPE</span><span>SHIPPING IN PUBLIC</span><span>EST. 30 NOV 2026, 2:13 AM SGT</span></div>
+<nav>
+  <span class="brand">ZIEDKE</span>
+  <a href="index.html">Home</a>
+  <a href="packages.html">Packages</a>
+  <a href="clients.html">Who it protects</a>
+  <a href="workshops.html">Workshops</a>
+  <a href="papers/index.html">Papers</a>
+  <a href="book.html">Book a consultation</a>
+  <a href="advisors.html">Become an advisor</a>
+  <a href="https://github.com/evecount/ziedke">Research</a>
+</nav>
+<main>
+  <p class="kicker">Workshops · For engineering teams</p>
+  <h1>The workshop your engineers will ask you to book.</h1>
+  <p class="lede">Let us be honest about how this usually goes. Post-quantum migration is on every roadmap and in nobody's sprint. Meanwhile your engineers can see exactly where the industry is heading, and "quantum" is the experience everyone wants on their record and nobody's employer is providing. This workshop fixes both problems in the same room — two days, hands on, in the teams the work actually lives in.</p>
+
+  <img class="pageimg" src="assets/workshop-team.webp" alt="A team of engineers in a ZIEDKE workshop, working the ratchet at the whiteboard">
+  <p class="quote"><b>Cohort 01: Tuesday 19 – Wednesday 20 January 2027, Singapore.</b> Intake is open through December and closes 14 December or at 24 seats. Book a team of 2–3 below; waitlist rolls to Cohort 02 in early March, after Chinese New Year.</p>
+  <h2>What your engineers actually do</h2>
+  <p>No slideware marathon. Participants bring a laptop and work the real pipeline, on the working ZIEDKE prototype, end to end:</p>
+  <ol class="steps">
+    <li><h3>Harvest</h3><p>Collect timing, scheduling and state artifacts from their own machines and read the raw stream the way an entropy source sees it.</p></li>
+    <li><h3>Measure</h3><p>Compute Shannon and min-entropy on their own data, run the SP 800-90B health tests (Repetition Count, Adaptive Proportion), and learn why the conservative number is the only one that counts — including the published evidence on entropy collapse when sources are combined carelessly.</p></li>
+    <li><h3>Condition and ratchet</h3><p>Distil a window through SHA3-256 + HKDF, evolve a key state K(t) → K(t+1), and seed ML-KEM (FIPS 203) key formation from it. Post-quantum cryptography, hands on keys, not on a whiteboard.</p></li>
+    <li><h3>Judge</h3><p>Close with the threat model: what a remote adversary can and cannot infer, what the literature does and does not claim, and how to run the same audit thinking on their own estate.</p></li>
+  </ol>
+
+  <h2>What they walk out with</h2>
+  <div class="cards">
+    <div class="card"><b class="tag">Experience</b><p>Documented, hands-on post-quantum experience: entropy measurement, SP 800-90B method, ML-KEM key formation. Real lines for a CV and a performance review, not attendance at another webinar.</p></div>
+    <div class="card"><b class="tag">Credit</b><p>Workshop completion counts as the training component toward the ZIEDKE Certified Practitioner (ZCP) exam — for client engineers exactly as for our own advisors.</p></div>
+    <div class="card"><b class="tag">For the boss</b><p>A one-page readout of what the team measured on its own machines, and what it means for the estate. The workshop quietly starts the audit conversation with evidence instead of a pitch.</p></div>
+  </div>
+
+  <h2>The recommended format: two days, in teams of two or three</h2>
+  <p><b>Book a team of 2 or 3 engineers, not a lone seat.</b> No single engineer holds an estate's whole problem: one knows the infrastructure, one knows the services, one knows where the bodies are buried. A team of two or three covers the distributed needs between them, does the exercises against their real architecture, and carries the method home intact. That is also the honest shape of this work: ZIEDKE is built to make engineering teams stronger at the thing that is coming, not to thin them out. Nothing here replaces an engineer; it gives two or three of them a skill their employer will need and the market barely has.</p>
+  <div class="price">S$450<small>per participant · two full days · lunch and refreshments included both days</small></div>
+  <p>Priced deliberately at the level a manager can approve without a committee, because the person who should be asking for this is the engineer, and the ask should be easy to say yes to. Completion counts as the training component toward ZCP Practitioner certification.</p>
+  <table>
+    <tr><th>Ticket</th><th>Who it is for</th><th>Price</th></tr>
+    <tr><td>Team of 3 (recommended)</td><td>Infra + service + security coverage of one estate</td><td>S$1,350</td></tr>
+    <tr><td>Team of 2</td><td>A pair splitting platform and application concerns</td><td>S$900</td></tr>
+    <tr><td>Individual</td><td>Solo engineers; we will pair you with a table team on the day</td><td>S$450</td></tr>
+  </table>
+  <p class="fineprint">Cohorts of 12–24, seated in their teams. Also available in-house for a whole department, priced per cohort in writing. Half-day taster sessions exist for teams who want the vocabulary first; the two-day is the one that leaves engineers certified-ready and carrying measurements from their own machines.</p>
+
+  <h2>If you are the SDM who just got this forwarded</h2>
+  <p>Your engineer sent you the ask (yes, we wrote it with them — it is in our outreach pack, unhidden). Here is what a software development manager actually gets out of saying yes, and the questions SDMs ask us, answered the way you would want them answered:</p>
+  <table>
+    <tr><th style="width:26%">What you are weighing</th><th>The straight answer</th></tr>
+    <tr><td>"What do I get for the roadmap?"</td><td>The PQC-familiarisation item that has slipped three quarters gets a date, a cohort, and a written readout of what your own estate measured. That is a status update you can paste upward.</td></tr>
+    <tr><td>"Will training make them leave?"</td><td>Engineers leave managers who stall their growth, not managers who fund it. The people we certify inside your estate are certified to run ZIEDKE for you — their new skill points at your roadmap, your systems, your promotion ladder. That is rather the design.</td></tr>
+    <tr><td>"Why a team of 2–3, not one seat?"</td><td>Because your needs are distributed — infra, services, security. One seat returns with notes; a team returns with the method installed and the readout already argued through.</td></tr>
+    <tr><td>"What does procurement look like?"</td><td>Eventbrite checkout or a one-page invoice. S$450 a seat is inside most managers' discretionary training approval; no vendor onboarding saga for a workshop.</td></tr>
+    <tr><td>"What happens after?"</td><td>Nothing you did not ask for. The readout is yours either way. If your estate's numbers argue for an audit, your own engineers will be the ones saying so — they ran the method themselves.</td></tr>
+  </table>
+  <div class="cta-row"><a class="cta" href="book.html">Book a workshop</a><a class="cta alt" href="advisors.html">The certification it feeds</a></div>
+<footer><p>ZIEDKE is an original project by <b>Gwendalynn Lim</b> and a property of <b>Eve Count</b> · <a href="mailto:gwen@evecount.com">gwen@evecount.com</a> · ziedke.com<br><span class="fineprint">ZIEDKE is in research-prototype and pilot stage. Entropy claims are presented as measurements from your own audit, not certifications. Advisors may only sell packages they are certified for, and may only make claims in the certified materials. That honesty is part of the product.</span></p></footer>
+</main></body></html>
