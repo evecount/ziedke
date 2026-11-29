@@ -1,11 +1,10 @@
 # ZIEDKE — The Advisor Programme (business model)
 
-**The model is financial planning, applied to cryptographic entropy.**
+**The model is a certified advisor programme, applied to cryptographic entropy.**
 
 Clients do not buy entropy infrastructure off a web page. They buy
 from a trained advisor who assessed their estate, recommended the
-right package, and stands behind it — the way clients buy protection
-and planning from a certified financial planner. ZIEDKE therefore
+right package, and stands behind it. ZIEDKE therefore
 sells through certified advisors, and certification is earned the
 way cloud certifications are earned: training first, an exam you
 must pass, then the right to sell.
@@ -14,8 +13,8 @@ must pass, then the right to sell.
 
 1. **The house (ZIEDKE):** owns the technology, the research
    programme, the certified materials, the training and the exams.
-2. **Certified advisors:** hired and trained like financial
-   planners. They run discovery, sell the packages their level
+2. **Certified advisors:** hired and trained as certified
+   advisors. They run discovery, sell the packages their level
    licenses them for, and carry the client relationship.
 3. **Clients:** browse packages in the client area (ziedke.com),
    book a consultation, and are matched to an advisor certified
@@ -64,14 +63,13 @@ objection-handling cards, and package pricing set per estate
 in writing. Earnings are commission on closed packages and
 carried engagements, set out in the advisor agreement. No
 joining fees, no inventory, no cold-call lists — advisors build
-a book of clients on referrals and delivered audits, like
-planners do.
+a book of clients on referrals and delivered audits, the way certified advisors do.
 
 ## Why this model fits this product
 
 - The product is **trust goods**: clients cannot verify entropy
   claims themselves, so the seller's credential and discipline
-  are part of the product (exactly why planners are licensed).
+  are part of the product (exactly why advisors are certified).
 - The audit is a **natural first sale**: low-risk, fixed-scope,
   and its report does the closing for the pilot.
 - Certification creates **supply control**: nobody sells ZIEDKE
@@ -122,7 +120,7 @@ stand behind the numbers. Reports credit the internal team for
 fixes. This is a selling rule, not a slogan: an engagement that
 threatens the internal team will be resisted by exactly the
 people who must run it, and an advisor who pitches replacement
-is off-script. Nobody gets fired for buying insurance; that is
+is off-script. Nobody gets fired for finding a problem early; that is
 the point of it.
 
 ## The USP advisors lead with: unclaimed territory

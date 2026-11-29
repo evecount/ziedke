@@ -26,8 +26,8 @@ bound to post-quantum standards (ML-KEM, FIPS 203).
 A structured search of the peer-reviewed literature (ScienceDirect,
 November 2026, four research angles) found **no one else working
 this source**: no papers, no products, no competing salesforce.
-That gap is the opportunity. ZIEDKE is sold the way insurance is
-sold — by certified advisors offering fixed closing packages,
+That gap is the opportunity. ZIEDKE is sold
+by certified advisors offering fixed closing packages,
 monthly care retainers, and hands-on workshops — to clients whose
 own engineers are trained to maintain it. Nobody gets replaced;
 estates get measured, then protected.
@@ -134,11 +134,11 @@ We size bottom-up rather than borrowing a TAM headline:
    engineer uses to ask their own boss. Champions inside estates
    pull audits and pilots behind them.
 2. **Certified advisors are the salesforce.** Recruited and
-   trained like financial planners, examined before they may
+   trained as certified advisors, examined before they may
    sell (ZCP sells audits; ZCA sells pilots; ZSA sells rollouts),
    paid on closed packages. Claims discipline is examined and
    revocable — the salesforce cannot overclaim the science.
-3. **Insurance framing throughout.** Protection language, care
+3. **Protection framing throughout.** Protection language, care
    retainers, no-one-gets-fired positioning: client engineers are
    trained and certified by ZIEDKE and credited in its reports.
    We sell alongside engineering teams, never against them.
@@ -149,8 +149,8 @@ We size bottom-up rather than borrowing a TAM headline:
 ## 6b. Strategic partnerships for distribution
 
 ZIEDKE does not need to build every channel itself. The model is
-designed to be distributed — packages a partner can carry the way
-brokers carry insurance lines. All entries below are **targets,
+designed to be distributed — packages a partner can carry
+as a product line. All entries below are **targets,
 not signed partners**; the status column says so, and the site
 describes partner classes only, naming nobody until a signature
 exists.
@@ -254,7 +254,7 @@ machines generate just by doing their work. Your AI agents jitter,
 stall, branch and remember, and that history is unpredictable in
 a way no outsider can replay. ZIEDKE harvests it, measures it to
 the NIST standard, and turns it into post-quantum keys that
-evolve continuously. We sell it the way insurance is sold:
+evolve continuously. We sell it through
 certified advisors, fixed packages, monthly care, and workshops
 your engineers will literally ask you to book — because
 post-quantum experience is the rarest line on a CV right now.
