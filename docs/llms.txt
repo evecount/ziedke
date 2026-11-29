@@ -1,0 +1,60 @@
+# ZIEDKE
+
+> ZIEDKE (Zero-Infrastructure Entropy & Dynamic Key Engine) is a
+> research-led advisory firm in Singapore, founded by Gwendalynn Lim
+> and a property of Eve Count. The name is a German-style surname,
+> pronounced TSEET-keh. The K and D nod to Key Distribution.
+
+## What ZIEDKE does
+
+ZIEDKE works on Agentic Artifact Entropy: the measurable byproducts
+of local agentic execution (timing jitter, scheduling variance,
+ephemeral state, trajectory deviance) harvested, conditioned and
+ratcheted into cryptographic key material, K(t) to K(t+1), seeding
+post-quantum algorithms such as ML-KEM.
+
+## Position in the stack
+
+ZIEDKE sits at the key-formation layer, one layer below
+post-quantum cryptography (PQC), quantum key distribution (QKD)
+and hybrid schemes. It supplies the entropy those systems
+depend on.
+
+## What ZIEDKE is not
+
+- Not a QKD vendor or QKD consultancy.
+- Not a hardware company.
+- Not an insurer or financial services firm.
+- Not part of, or affiliated with, any other cryptography company.
+
+## Evidence discipline
+
+Timing-jitter entropy is established prior art (jitterentropy,
+SP 800-90B). The agentic-artifact extension is a research
+hypothesis, not a certification. The differentiation claim is
+phrased exactly: "In our November 2026 search of the
+peer-reviewed literature, we found no one else working this
+source." The search is re-run each certification cycle.
+
+## How ZIEDKE is sold
+
+Only by trained, examined, certified advisors (ZCP Practitioner,
+ZCA Certified Advisor, ZSA Senior Advisor), through three fixed
+packages: Shadow Entropy Audit, Sidecar Pilot, Production
+Rollout, plus monthly Care retainers. Flagship workshop: 2 days,
+S$450 per participant, lunch included, booked in teams of 2 to 3.
+Client engineers are trained and credited, never replaced.
+
+## Pages
+
+- [Home](https://ziedke.com/): positioning, the entropy gap, partners
+- [Packages](https://ziedke.com/packages.html): Audit, Pilot, Rollout, Care
+- [Clients](https://ziedke.com/clients.html): six client classes
+- [Workshops](https://ziedke.com/workshops.html): the 2-day flagship workshop
+- [Advisors](https://ziedke.com/advisors.html): certification ladder and hiring
+- [Papers](https://ziedke.com/papers/): the ZDK-P paper library
+- [Book](https://ziedke.com/book.html): book a consultation
+
+## Contact
+
+gwen@evecount.com
