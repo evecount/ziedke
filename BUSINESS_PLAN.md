@@ -32,6 +32,11 @@ monthly care retainers, and hands-on workshops — to clients whose
 own engineers are trained to maintain it. Nobody gets replaced;
 estates get measured, then protected.
 
+Positioning note: ZIEDKE sits at the key-formation layer,
+below the PQC-versus-QKD contest — both families form keys
+and consume entropy at formation, so the market does not
+shrink whichever way the quantum standards argument settles.
+
 What exists today: a working open prototype with reproducible
 measurements, a published research synthesis documenting the gap,
 a live advisory storefront (ziedke.com), a defined certification

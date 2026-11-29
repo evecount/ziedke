@@ -56,6 +56,12 @@
     <div class="card"><b class="tag">Harvest now, decrypt later</b><p>Adversaries stockpile encrypted traffic today for quantum decryption tomorrow. Static, long-lived keys are the exposure — and post-quantum migration is already a board-level deadline.</p></div>
   </div>
 
+
+  <h2>One layer below both: PQC, QKD, hybrid</h2>
+  <p>People argue about which quantum technology wins. The argument does not touch ZIEDKE, because ZIEDKE is not one of the contenders — it sits underneath all of them, at the point where keys are formed.</p>
+  <p><b>Post-quantum cryptography</b> generates its keys in software, and software key generation is exactly as strong as the seed entropy behind it. <b>Quantum key distribution</b> moves keys with physics, and still consumes trusted local randomness at every step: basis choices, sifting, privacy amplification, and the authentication keys that keep the quantum channel itself honest. <b>Hybrid estates</b>, which is what everyone will actually run, need both — and a key-formation layer that does not care which side of the house a key is destined for.</p>
+  <p>That is the layer ZIEDKE occupies: local, measured, continuously ratcheting entropy for key formation across any quantum system. PQC or QKD is a procurement decision that can change next year. Where your keys begin is an architecture decision, and it is already made, every day, by default. ZIEDKE makes it deliberately.</p>
+
   <h2>Our packages</h2>
   <p>Three packages, sold only by certified ZIEDKE advisors, each starting with measurement rather than promises.</p>
   <div class="cards">

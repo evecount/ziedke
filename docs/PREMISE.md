@@ -118,3 +118,15 @@ Kills it: a demonstrated predictor — given everything a remote
 adversary can actually observe, forecast the artifact stream well
 enough to collapse H∞(X|Z). That experiment is invited; it is
 research angle 2, and the project would rather know.
+
+## Scope note: the key-formation layer
+
+ZIEDKE is deliberately positioned below the PQC-versus-QKD
+debate. Both families form keys, and both consume entropy at
+formation time: PQC at software key generation, QKD at basis
+selection, privacy amplification and channel authentication,
+hybrids at both. A local, measured entropy source for key
+formation is therefore compatible with any quantum system an
+estate eventually standardises on, which is precisely why the
+work is framed around key formation rather than around any
+single algorithm or device.
