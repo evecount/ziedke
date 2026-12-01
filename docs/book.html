@@ -15,7 +15,7 @@
 <meta name="twitter:title" content="Book a consultation — ZIEDKE">
 <meta name="twitter:description" content="Book a consultation with a certified ZIEDKE advisor: discovery call, audit scoping, or advisor programme enquiry.">
 </head><body>
-<div class="topstrip"><span>ZIEDKE <span class="dot">●</span> v0.1 — RESEARCH PROTOTYPE</span><span>SHIPPING IN PUBLIC</span><span>EST. 30 NOV 2026, 2:13 AM SGT</span></div>
+<div class="topstrip"><span>ZIEDKE <span class="dot">●</span> KEY FORMATION, MEASURED</span><span>SINGAPORE</span><span>EST. 2026</span></div>
 <nav>
   <span class="brand"><img src="assets/logo-ziedke.png" alt="ZIEDKE" style="height:30px;width:auto;vertical-align:middle"></span>
   <a href="index.html">Home</a>
@@ -23,7 +23,7 @@
   <a href="clients.html">Who it protects</a>
   <a href="workshops.html">Workshops</a>
   <a href="papers/index.html">Papers</a>
-  <a href="book.html">Book a consultation</a>
+  <a class="cta navcta" href="book.html">Book a consultation</a>
   <a href="advisors.html">Become an advisor</a>
   <a href="https://github.com/evecount/ziedke">Research</a>
 </nav>
@@ -44,22 +44,37 @@
       <option value="Package 1 — Shadow Entropy Audit">Package 1 — Shadow Entropy Audit</option>
       <option value="Package 2 — Sidecar Pilot">Package 2 — Sidecar Pilot</option>
       <option value="Package 3 — Production Rollout">Package 3 — Production Rollout</option>
+      <option value="Workshop — Cohort 01 team booking">Workshop — Cohort 01 team booking (19–20 Jan 2027)</option>
+      <option value="Speaking engagement">Speaking engagement</option>
       <option value="Becoming a ZIEDKE advisor">Becoming a ZIEDKE advisor</option>
     </select>
     <label for="notes">Anything we should know? (estate size, cloud/on-prem mix, PQC deadlines)</label>
     <textarea id="notes" rows="4"></textarea>
     <div class="cta-row"><button class="cta" type="submit">Request my consultation</button></div>
-    <p class="fineprint">Submitting opens your email client with the consultation request addressed to gwen@evecount.com — nothing is sent until you press send there. Prefer to write directly? Email <a href="mailto:gwen@evecount.com">gwen@evecount.com</a> with the subject "ZIEDKE consultation".</p>
+    <p class="fineprint">Your request goes straight to the ZIEDKE inbox. Prefer email? Write to <a href="mailto:gwen@evecount.com">gwen@evecount.com</a> with the subject "ZIEDKE consultation".</p><p class="fineprint" id="formerror" style="display:none;color:#b3261e">That send did not go through. Please email gwen@evecount.com directly and mention this page.</p>
   </form>
   <script>
     const params = new URLSearchParams(location.search);
-    const map = { audit: 1, pilot: 2, rollout: 3 };
-    if (map[params.get('package')] !== undefined) document.getElementById('package').selectedIndex = map[params.get('package')];
-    document.getElementById('bookform').addEventListener('submit', function (e) {
+    const map = { audit: 1, pilot: 2, rollout: 3, workshop: 4, speaking: 5, advisor: 6 };
+    const sel = document.getElementById('package');
+    if (map[params.get('package')] !== undefined) sel.selectedIndex = map[params.get('package')];
+    if (map[params.get('interest')] !== undefined) sel.selectedIndex = map[params.get('interest')];
+    document.getElementById('bookform').addEventListener('submit', async function (e) {
       e.preventDefault();
       const v = id => document.getElementById(id).value.trim();
-      const body = ['Name: ' + v('name'), 'Email: ' + v('email'), 'Organisation: ' + v('org'), 'Interested in: ' + v('package'), '', v('notes')].join('\n');
-      location.href = 'mailto:gwen@evecount.com?subject=' + encodeURIComponent('ZIEDKE consultation — ' + v('package')) + '&body=' + encodeURIComponent(body);
+      const btn = this.querySelector('button[type=submit]');
+      btn.disabled = true; btn.textContent = 'Sending…';
+      try {
+        const r = await fetch('https://formsubmit.co/ajax/gwen@evecount.com', {
+          method: 'POST', headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+          body: JSON.stringify({ name: v('name'), email: v('email'), organisation: v('org'), interest: v('package'), notes: v('notes'), _subject: 'ZIEDKE enquiry — ' + v('package'), _template: 'table' })
+        });
+        if (!r.ok) throw new Error('send failed');
+        this.innerHTML = '<h2>Request received.</h2><p>Thank you. A certified advisor replies within two business days. If your enquiry is about Cohort 01, note intake closes 14 December 2026.</p>';
+      } catch (err) {
+        btn.disabled = false; btn.textContent = 'Request my consultation';
+        document.getElementById('formerror').style.display = 'block';
+      }
     });
   </script>
 <footer><p>ZIEDKE is an original project by <b>Gwendalynn Lim</b> and a property of <b>Eve Count</b> · <a href="mailto:gwen@evecount.com">gwen@evecount.com</a> · ziedke.com<br><span class="fineprint">ZIEDKE is in research-prototype and pilot stage. Entropy claims are presented as measurements from your own audit, not certifications. Advisors may only sell packages they are certified for, and may only make claims in the certified materials. That honesty is part of the product.</span></p></footer>

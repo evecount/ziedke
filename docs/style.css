@@ -136,3 +136,11 @@ html{scrollbar-color:#0f62fe #eef4ff}
   footer{margin:2.4rem -1.1rem -3rem;padding:1.4rem 1.1rem}
   input,select,textarea{font-size:16px} /* stops iOS zoom */
 }
+
+.navcta{padding:.45rem 1rem;font-size:.85rem;border-radius:999px}
+.proof{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:1px;background:var(--line,#d6dde8);border:1px solid var(--line,#d6dde8);margin:1.6rem 0}
+.proof div{background:#fff;padding:1rem 1.1rem}
+.proof b{display:block;font-size:1.7rem;color:var(--blue);line-height:1.1}
+.proof span{font-size:.8rem;letter-spacing:.04em;text-transform:uppercase;color:#525252}
+.offer{border:2px solid var(--blue);padding:1.4rem 1.5rem;margin:1.8rem 0;background:#f4f8ff}
+.offer .price-line{font-size:1.35rem;font-weight:700;color:var(--blue)}
