@@ -144,3 +144,37 @@ html{scrollbar-color:#0f62fe #eef4ff}
 .proof span{font-size:.8rem;letter-spacing:.04em;text-transform:uppercase;color:#525252}
 .offer{border:2px solid var(--blue);padding:1.4rem 1.5rem;margin:1.8rem 0;background:#f4f8ff}
 .offer .price-line{font-size:1.35rem;font-weight:700;color:var(--blue)}
+
+/* ——— Motion layer: dividers, reveals, progress (added 1 Dec) ——— */
+/* Section dividers: the plain h2 hairline becomes a gradient rule with a Δ node */
+h2{border-top:none;position:relative;padding-top:1.6rem}
+h2::before{content:"";position:absolute;top:0;left:0;right:0;height:2px;
+  background:linear-gradient(90deg,var(--blue) 0%,#8a3ffc 45%,#ee5396 75%,transparent 100%)}
+h2::after{content:"Δ";position:absolute;top:-.62rem;right:0;font-size:.8rem;color:#8a3ffc;
+  background:#fff;padding:0 .3rem;font-family:ui-monospace,Menlo,monospace}
+
+/* Ratchet divider band: full-bleed, dotted grid, slow mono marquee */
+.ratchet-band{margin:2.2rem -2rem 0;overflow:hidden;background:#161616;color:#a6c8ff;
+  border-top:1px solid #161616;border-bottom:1px solid #161616;
+  background-image:radial-gradient(circle,#3a4a63 1px,transparent 1.2px);background-size:22px 22px}
+.ratchet-track{display:flex;width:max-content;padding:.5rem 0;white-space:nowrap;
+  font-family:ui-monospace,Menlo,monospace;font-size:.78rem;letter-spacing:.12em;
+  animation:ratchet 46s linear infinite}
+.ratchet-band:hover .ratchet-track{animation-play-state:paused}
+@keyframes ratchet{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+
+/* Scroll progress hairline, fixed under the sticky nav */
+.scroll-progress{position:fixed;top:0;left:0;right:0;height:2px;z-index:50;transform-origin:0 50%;
+  transform:scaleX(0);background:linear-gradient(90deg,var(--blue),#8a3ffc,#ee5396)}
+
+/* Scroll reveals (only when JS motion is active) */
+.js-motion .rv{opacity:0;transform:translateY(20px);
+  transition:opacity .7s ease var(--rvd,0ms),transform .7s cubic-bezier(.22,.8,.32,1) var(--rvd,0ms)}
+.js-motion .rv-in{opacity:1;transform:none}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion: reduce){
+  .ratchet-track{animation:none}
+  html{scroll-behavior:auto}
+  .js-motion .rv{opacity:1;transform:none;transition:none}
+}
+@media(max-width:860px){.ratchet-band{margin:1.8rem -1.1rem 0}}
